@@ -1,0 +1,15 @@
+.venv*/
+models/
+voices/*
+!voices/.gitkeep
+__pycache__/
+*.py[cod]
+*.wav
+*.mp3
+*.flac
+*.onnx
+*.onnx_data
+*.onnx.data
+.env
+*.log
+.cache/
